@@ -14,28 +14,23 @@ This documentation site is where that mission is explained, step by step, for ev
 
 ## Repository Map
 
-Give Protocol is built across four repositories. This docs site serves as the navigational starting point.
+Give Protocol is built across three active repositories. (`give-protocol-backend` is archived; the Supabase backend lives in `give-protocol-webapp`.) This docs site serves as the navigational starting point.
 
 ```mermaid
 flowchart TD
     DOCS["give-protocol-docs<br/>(this repo)<br/>Documentation Site"]
-    WEBAPP["give-protocol-webapp<br/>React Web Application"]
-    BACKEND["give-protocol-backend<br/>Supabase Database and Admin"]
+    WEBAPP["give-protocol-webapp<br/>React Web Application<br/>+ Supabase migrations and Edge Functions"]
     CONTRACTS["give-protocol-contracts<br/>Solidity Smart Contracts"]
 
     DOCS -.->|documents| WEBAPP
-    DOCS -.->|documents| BACKEND
     DOCS -.->|documents| CONTRACTS
-    WEBAPP -->|reads/writes| BACKEND
     WEBAPP -->|calls| CONTRACTS
-    BACKEND -->|schema for| WEBAPP
 ```
 
 | Repository | Description | Link |
 |------------|-------------|------|
 | **give-protocol-docs** | Jekyll documentation site (this repo). User guides, technical reference, and platform overview. | [GitHub](https://github.com/GiveProtocol/give-protocol-docs) |
-| **give-protocol-webapp** | React 18 + TypeScript progressive web app. Multi-chain wallet integration, fiat payments, donor/charity/volunteer portals. | [GitHub](https://github.com/GiveProtocol/give-protocol-webapp) |
-| **give-protocol-backend** | Supabase PostgreSQL backend. 51 database migrations, RLS policies, admin dashboard, authentication services. | [GitHub](https://github.com/GiveProtocol/give-protocol-backend) |
+| **give-protocol-webapp** | React 18 + TypeScript progressive web app. Multi-chain wallet integration, fiat payments, donor/charity/volunteer portals. Also owns the Supabase backend: database migrations, RLS policies, Edge Functions. | [GitHub](https://github.com/GiveProtocol/give-protocol-webapp) |
 | **give-protocol-contracts** | Solidity smart contracts on Hardhat. Donation processing, recurring distributions, portfolio funds, volunteer verification. Deployed on Base, Ethereum, Optimism, Arbitrum, Polygon, and Avalanche networks. | [GitHub](https://github.com/GiveProtocol/give-protocol-contracts) |
 
 ## Documentation Structure

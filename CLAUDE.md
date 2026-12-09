@@ -4,11 +4,12 @@ Give Protocol Documentation - Jekyll-based documentation site for the Give Proto
 
 ## Repository Structure
 
-This is the **docs** repository, one of four Give Protocol repositories:
-- **give-protocol-webapp**: React/Vite Progressive Web App
+This is the **docs** repository, one of three active Give Protocol repositories:
+- **give-protocol-webapp**: React/Vite Progressive Web App, plus the Supabase backend (migrations and Edge Functions)
 - **give-protocol-contracts**: Solidity smart contracts and Hardhat infrastructure
 - **give-protocol-docs** (this repo): Jekyll documentation site
-- **give-protocol-backend**: Supabase backend and admin functions
+
+`give-protocol-backend` is archived.
 
 ## Essential Commands
 
